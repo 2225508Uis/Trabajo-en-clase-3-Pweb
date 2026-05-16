@@ -1,3 +1,10 @@
+
+.tit {
+  font-size: 56px;
+  color: green;
+  text-align: center
+}
+/*default css*/
 .counter {
   font-size: 16px;
   padding: 5px 10px;
