@@ -7,7 +7,8 @@ import MisDatos from './components/MisDatos'
 
 function App() {
 
-  let logueado = true;
+  const logueado = false;
+  let content;
 
   if (logueado) {
     content = <MisDatos />
@@ -17,13 +18,14 @@ function App() {
 
   return (
     <>
+
       <Titulo/>
       <Profile/>
       <Buton/>
       <br/>
 
       <div>
-        {logueado && <MisDatos />}
+        {content}
      </div>
 
     </>
